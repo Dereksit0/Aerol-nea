@@ -1,0 +1,14 @@
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\bin\Debug\net10.0\AirlineSystem.exe
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\bin\Debug\net10.0\AirlineSystem.deps.json
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\bin\Debug\net10.0\AirlineSystem.runtimeconfig.json
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\bin\Debug\net10.0\AirlineSystem.dll
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\bin\Debug\net10.0\AirlineSystem.pdb
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.AssemblyInfoInputs.cache
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.AssemblyInfo.cs
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.csproj.CoreCompileInputs.cache
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.dll
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\refint\AirlineSystem.dll
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.pdb
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\AirlineSystem.genruntimeconfig.cache
+C:\Users\usuario01\source\repos\AirlineSystem\AirlineSystem\obj\Debug\net10.0\ref\AirlineSystem.dll

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AirlineSystem/AirlineSystem.csproj" />
+  <Project Path="Pasajeros/Pasajeros.csproj" />
+  <Project Path="Vuelos/Vuelos.csproj" />
+</Solution>
